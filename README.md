@@ -122,7 +122,7 @@ Turn it on from **Customize** in the sidebar and sign in when prompted. Keep the
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/rania-remote-pilot/rania-mcp
+gemini extensions install https://github.com/rania-remote-pilot/rania
 ```
 
 Or add this to `~/.gemini/settings.json`:
