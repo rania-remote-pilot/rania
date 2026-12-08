@@ -1,0 +1,10 @@
+{
+  "name": "rania",
+  "version": "0.8.3",
+  "description": "RANIA (Remote Pilot | PC Control): let your AI assistant work on your computers, the ones you link and approve.",
+  "mcpServers": {
+    "rania": {
+      "httpUrl": "https://rania.app/mcp"
+    }
+  }
+}
