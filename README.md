@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="RANIA logo" width="160" height="160">
+  <img src="assets/rania-wink.gif" alt="RANIA, the winking cat pilot" height="200">
 </p>
 
 <h1 align="center">RANIA Remote Pilot</h1>
