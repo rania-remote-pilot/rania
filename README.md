@@ -206,3 +206,5 @@ Most MCP-compatible apps have an "add remote server" option. Use:
 RANIA's server is a hosted service run by RANIA APPS (ABN 72 784 304 788). This repository holds documentation and listing files only; it does not contain the server code. The README and assets are for information only.
 
 Copyright (c) 2026 RANIA APPS (ABN 72 784 304 788). All rights reserved. See [LICENSE](LICENSE).
+
+RANIA™, RANIA Remote Pilot™ and the RANIA cat logo are trade marks of RANIA APPS. No licence to use them is granted.
