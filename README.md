@@ -13,19 +13,31 @@ Let the AI assistant you already use work on your computers, the ones you link a
   <a href="https://rania.app/legal/privacy">Privacy</a>
 </p>
 
+<p align="center">
+  <a href="https://rania.app/download"><img src="https://img.shields.io/badge/Download-Free%20for%20Windows-ff7a59?style=for-the-badge&logo=windows" alt="Download free for Windows"></a>
+  <a href="https://rania.app/connect"><img src="https://img.shields.io/badge/Connect-your%20AI-1f6feb?style=for-the-badge" alt="Connect your AI"></a>
+  <a href="https://github.com/rania-remote-pilot/rania/stargazers"><img src="https://img.shields.io/github/stars/rania-remote-pilot/rania?style=for-the-badge&color=ffb84d" alt="GitHub stars"></a>
+</p>
+
+<p align="center">
+  <img src="assets/rania-demo.gif" alt="RANIA in action: your AI working on your own PC" width="560">
+</p>
+
+<p align="center"><b>Like RANIA? Give us a ⭐ on GitHub. It helps other people find us.</b></p>
+
 ---
 
 ## Free. Every tool. No card.
 
-- **Free plan, forever:** every tool open, 10,000 tool calls a month, 1 linked PC, no card needed.
+- **Free plan, forever:** every tool open, 11,000 tool calls a month, 1 linked PC, no card needed.
 - **Built-in maintenance tools:** read-only health checks (performance, network, printer, updates, disk) plus maintenance tools that always show their plan first.
 - **From your phone or any device:** open the AI assistant you already use and just say what you need.
-- **160+ tools in one place** with version 0.8.3: files, documents, apps, screen, mouse and keyboard, and maintenance.
+- **160+ tools in one place**: files, documents, apps, screen, mouse and keyboard, and maintenance.
 - **You stay in control:** you approve sensitive actions on your PC, and a Stop button works at any moment.
 - **In your language:** 18 languages, including right-to-left Arabic.
 - **Works with many AI assistants that support MCP / custom connectors:** no lock-in to one company.
 
-More than one PC? **Personal: US$4.99/month or US$49/year** (2 months free): up to 5 PCs, no call cap (fair use). **Pro: US$19/month**: up to 20 PCs, for power users and small businesses. Organisations: contact us. On the free plan, going over 10,000 tool calls in a month shows a "monthly limit reached" message (status, ping and list calls are not counted). If the free monthly allowance ever changes, we will email you at least 30 days before.
+More than one PC? **Personal: US$4.99/month or US$49/year** (2 months free): up to 5 PCs, no call cap (fair use). **Pro: US$19/month**: up to 20 PCs, for power users and small businesses. Organisations: contact us. On the free plan, going over 11,000 tool calls in a month shows a "monthly limit reached" message (status, ping and list calls are not counted). If the free monthly allowance ever changes, we will email you at least 30 days before.
 
 ## What is RANIA?
 
